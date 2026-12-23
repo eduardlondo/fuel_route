@@ -85,7 +85,7 @@ REST_FRAMEWORK = {
 }
 
 # OpenRouteService free API key — user must set this in .env
-ORS_API_KEY = "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6ImQyODI5M2ZmZDMyMDQ3NmM4NGNlM2Y0MDhiOTM3Njk4IiwiaCI6Im11cm11cjY0In0="
+ORS_API_KEY = ""
 
 # Fuel station CSV path
 FUEL_CSV_PATH = BASE_DIR / "fuel_stations.csv"
